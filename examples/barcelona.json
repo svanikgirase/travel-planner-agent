@@ -1,0 +1,13 @@
+{
+  "origin": "Prague",
+  "destination": "Barcelona",
+  "start_date": "2027-04-10",
+  "end_date": "2027-04-13",
+  "travelers": 2,
+  "budget": 900,
+  "preferences": {
+    "pace": "moderate",
+    "interests": ["history", "food", "nature"],
+    "dietary": "vegetarian"
+  }
+}

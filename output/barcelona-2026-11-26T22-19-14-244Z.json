@@ -1,0 +1,52 @@
+{
+  "end_date": "2027-04-13",
+  "transport": "Ryanair 06:00",
+  "travelers": 2,
+  "notes": "Moderate-paced itinerary for 2 travelers exploring history, food, and nature in Barcelona with full vegetarian dining options. Budget covers roundtrip Ryanair flights, 3 nights at Hotel Ciutat Vella, all entry tickets and tours, and daily food allowance.",
+  "costs": {
+    "food": 280,
+    "total": 851,
+    "activities": 192,
+    "lodging": 255,
+    "transport": 124
+  },
+  "destination": "Barcelona",
+  "lodging": "Hotel Ciutat Vella",
+  "start_date": "2027-04-10",
+  "days": [
+    {
+      "activities": [
+        "Sagrada Familia",
+        "Park Guell",
+        "Gothic Quarter walk"
+      ],
+      "date": "2027-04-10",
+      "weather": "sunny, 17 C",
+      "meals": "Spanish tortilla de patatas and tomato bread (pan con tomate) for lunch, vegetarian paella for dinner"
+    },
+    {
+      "meals": "Fresh tropical fruits from La Boqueria market and vegetarian tapas like pimientos de Padrón and patatas bravas in El Born",
+      "activities": [
+        "Barceloneta beach",
+        "La Boqueria market",
+        "Tapas tour in El Born"
+      ],
+      "date": "2027-04-11",
+      "weather": "sunny, 18 C"
+    },
+    {
+      "meals": "Catalan escalivada (roasted vegetables) with goat cheese and artisan vegetarian tapas in Poble-sec",
+      "date": "2027-04-12",
+      "activities": [
+        "Montjuic Castle"
+      ],
+      "weather": "cloudy, 19 C"
+    },
+    {
+      "date": "2027-04-13",
+      "weather": "sunny, 20 C",
+      "meals": "Traditional churros with chocolate for breakfast and a fresh Mediterranean vegetarian salad bowl before departure",
+      "activities": []
+    }
+  ]
+}

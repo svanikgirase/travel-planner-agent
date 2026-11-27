@@ -1,0 +1,42 @@
+{
+  "travelers": 1,
+  "days": [
+    {
+      "meals": "Enjoy traditional Roman Carbonara for lunch and Saltimbocca alla Romana for dinner.",
+      "activities": [
+        "Colosseum",
+        "Pantheon",
+        "Vatican Museums"
+      ],
+      "date": "2027-05-02",
+      "weather": "sunny, 23C"
+    },
+    {
+      "date": "2027-05-03",
+      "weather": "cloudy, 24C",
+      "activities": [
+        "Borghese Gallery"
+      ],
+      "meals": "Try fresh Cacio e Pepe for lunch and Roman Pizza for dinner."
+    },
+    {
+      "date": "2027-05-04",
+      "meals": "Savor Suppli for lunch and authentic Tiramisu before heading back.",
+      "activities": [],
+      "weather": "sunny, 25C"
+    }
+  ],
+  "transport": "Wizz Air 07:00 - 09:00",
+  "destination": "Rome",
+  "lodging": "The Beehive",
+  "costs": {
+    "transport": 55,
+    "lodging": 90,
+    "total": 293,
+    "food": 90,
+    "activities": 58
+  },
+  "start_date": "2027-05-02",
+  "notes": "Hotel wish of max 30 EUR was adjusted to 45 EUR per night as 30 EUR was unavailable in Rome, keeping total cost under the 300 EUR budget.",
+  "end_date": "2027-05-04"
+}

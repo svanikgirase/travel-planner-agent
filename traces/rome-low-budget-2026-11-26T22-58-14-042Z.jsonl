@@ -1,0 +1,5 @@
+{"t_ms":0,"type":"start","trip":{"origin":"Budapest","destination":"Rome","start_date":"2027-05-02","end_date":"2027-05-04","travelers":1,"budget":300,"preferences":{"pace":"fast","interests":["history","museum"],"dietary":"none"},"hotel_wish":"max 30 EUR per night"},"max_steps":15}
+{"t_ms":111285,"type":"tool_call","step":1,"name":"get_weather","args":{"destination":"Rome","start_date":"2027-05-02","end_date":"2027-05-04"}}
+{"t_ms":111286,"type":"tool_result","step":1,"name":"get_weather","ok":true,"result":{"destination":"Rome","forecast":[{"date":"2027-05-02","temp_c":23,"condition":"sunny"},{"date":"2027-05-03","temp_c":24,"condition":"cloudy"},{"date":"2027-05-04","temp_c":25,"condition":"sunny"}]}}
+{"t_ms":111287,"type":"tool_call","step":1,"name":"search_flights","args":{"destination":"Rome","origin":"Budapest","travelers":1}}
+{"t_ms":111289,"type":"tool_result","step":1,"name":"search_flights","ok":true,"result":{"travelers":1,"options":[{"airline":"Wizz Air","price":55,"depart":"07:00","arrive":"09:00","price_per_person":55,"total_price":55}]}}
